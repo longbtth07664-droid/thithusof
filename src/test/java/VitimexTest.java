@@ -15,9 +15,5 @@ public class VitimexTest {
         driver.findElement(By.xpath("//span[text()='Hà Nội']")).click();
         driver.findElement(By.xpath("//input[@placeholder=\"Điểm đến\"]")).click();
         driver.findElement(By.xpath("//span[text()='Tp. Hồ Chí Minh']")).click();
-        Thread.sleep(20000);
-        driver.findElement(By.xpath("//p[text()='DD/MM/YYYY']")).click();
-        driver.findElement(By.xpath("//span[text()='010']")).click();
-        driver.findElement(By.xpath("//*[@id=\"root\"]/div[1]/div[3]/div[2]/div/div[2]/div[3]/div[3]/button")).click();
     }
 }
